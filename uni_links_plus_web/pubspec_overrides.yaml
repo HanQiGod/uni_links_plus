@@ -1,0 +1,3 @@
+dependency_overrides:
+  uni_links_plus_platform_interface:
+    path: ../uni_links_plus_platform_interface
